@@ -3533,13 +3533,14 @@
     "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-516391.html",
     "identifier": "gmb-2026-516391",
     "marker-color": "#d62728",
-    "marker-size": "medium"
+    "marker-size": "medium",
+    "aantal_op_deze_locatie": 2
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
      4.363619,
-     52.098753
+     52.0988069
     ]
    }
   },
@@ -5130,7 +5131,7 @@
     "identifier": "gmb-2026-501934",
     "marker-color": "#d62728",
     "marker-size": "medium",
-    "aantal_op_deze_locatie": 2
+    "aantal_op_deze_locatie": 3
    },
    "geometry": {
     "type": "Point",
@@ -8420,13 +8421,14 @@
     "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-525395.html",
     "identifier": "gmb-2026-525395",
     "marker-color": "#d62728",
-    "marker-size": "medium"
+    "marker-size": "medium",
+    "aantal_op_deze_locatie": 2
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
      4.271028,
-     52.079112
+     52.0791659
     ]
    }
   },
@@ -8469,13 +8471,14 @@
     "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-502179.html",
     "identifier": "gmb-2026-502179",
     "marker-color": "#d62728",
-    "marker-size": "medium"
+    "marker-size": "medium",
+    "aantal_op_deze_locatie": 2
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
      4.25713,
-     52.065205
+     52.0652589
     ]
    }
   },
@@ -19080,13 +19083,14 @@
     "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-485582.html",
     "identifier": "gmb-2026-485582",
     "marker-color": "#d62728",
-    "marker-size": "medium"
+    "marker-size": "medium",
+    "aantal_op_deze_locatie": 2
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
      4.269661,
-     52.068525
+     52.0685789
     ]
    }
   },
@@ -20822,13 +20826,14 @@
     "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-520428.html",
     "identifier": "gmb-2026-520428",
     "marker-color": "#d62728",
-    "marker-size": "medium"
+    "marker-size": "medium",
+    "aantal_op_deze_locatie": 2
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
      4.269885,
-     52.063473
+     52.0635269
     ]
    }
   },
@@ -24407,13 +24412,13 @@
     "identifier": "gmb-2026-539616",
     "marker-color": "#d62728",
     "marker-size": "medium",
-    "aantal_op_deze_locatie": 2
+    "aantal_op_deze_locatie": 3
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
-     4.269253,
-     52.0993321
+     4.269329,
+     52.0993591
     ]
    }
   },
@@ -27435,13 +27440,14 @@
     "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-544582.html",
     "identifier": "gmb-2026-544582",
     "marker-color": "#d62728",
-    "marker-size": "medium"
+    "marker-size": "medium",
+    "aantal_op_deze_locatie": 2
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
      4.404825,
-     52.062112
+     52.0621659
     ]
    }
   },
@@ -28717,13 +28723,14 @@
     "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-547432.html",
     "identifier": "gmb-2026-547432",
     "marker-color": "#d62728",
-    "marker-size": "medium"
+    "marker-size": "medium",
+    "aantal_op_deze_locatie": 2
    },
    "geometry": {
     "type": "Point",
     "coordinates": [
      4.310098,
-     52.08892
+     52.0889739
     ]
    }
   },
@@ -41169,6 +41176,1166 @@
     "coordinates": [
      4.284151,
      52.084324
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "Omgevingsvergunning - Beschikking Verleend, Kepplerstraat 111, 2562 VH 's-Gravenhage, Kepplerstraat 109, 2562 VH 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "adres": "Kepplerstraat 111 te 's-Gravenhage; Kepplerstraat 109 te 's-Gravenhage",
+    "beschrijving": "het veranderen van de bedrijfsruimten Kepplerstraat 109 en 111 tot 2 woningen en het aanpassen van de voorgevel",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "2027-01-19",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574643.html",
+    "identifier": "gmb-2026-574643",
+    "marker-color": "#d62728",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.283637,
+     52.076401
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "Omgevingsvergunning - Aangevraagd, Ruychrocklaan 64, 2597 EP 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "adres": "Ruychrocklaan 64 te 's-Gravenhage",
+    "beschrijving": "het kappen van 2 zeedennen (stamomtrek 204-254), staande in de achtertuin van het perceel Ruychrocklaan 64",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574485.html",
+    "identifier": "gmb-2026-574485",
+    "marker-color": "#d62728",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.314395,
+     52.098186
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "Omgevingsvergunning - Beschikking aanvraag buiten behandeling gesteld, Antonie Duyckstraat 9, 2582 TB 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "adres": "Antonie Duyckstraat 9 te 's-Gravenhage",
+    "beschrijving": "het vergroten van de woning Antonie Duyckstraat 9 door het maken van een dakopbouw",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "2027-01-19",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-576354.html",
+    "identifier": "gmb-2026-576354",
+    "marker-color": "#d62728",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.277106,
+     52.089311
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "Omgevingsvergunning - Beschikking aanvraag buiten behandeling gesteld, Wognumstraat 122, 2547 TS 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "adres": "Wognumstraat 122 te 's-Gravenhage",
+    "beschrijving": "het veranderen van de woning Wognumstraat 122 door het maken van een constructieve doorbraak",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "2027-01-19",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-575889.html",
+    "identifier": "gmb-2026-575889",
+    "marker-color": "#d62728",
+    "marker-size": "medium",
+    "aantal_op_deze_locatie": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.269885,
+     52.0634191
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "APV Vergunning - Besluiten, Stadhouderslaan 37, 2517 HV 's-Gravenhage",
+    "type": "andere vergunning",
+    "adres": "Stadhouderslaan 37 te 's-Gravenhage",
+    "beschrijving": "(wow-672224), Het uitvoeren van wegwerkzaamheden van 18-1-2027 t/m 12-2-207 ter hoogte van locatie Stadhouderslaan 37",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "2027-01-18",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-575014.html",
+    "identifier": "gmb-2026-575014",
+    "marker-color": "#d62728",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.280719,
+     52.089056
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "Omgevingsvergunning - Aangevraagd, Strand Noord 44",
+    "type": "omgevingsvergunning",
+    "adres": "Strand Noord 44",
+    "beschrijving": "het op en afbouwen van een trampoline centrum op het perceel Strand Noord 44 voor de periode van maart tot november voor de duur van 20 jaar",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-576221.html",
+    "identifier": "gmb-2026-576221",
+    "marker-color": "#d62728",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.282466,
+     52.115263
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "Omgevingsvergunning - Beschikking Verleend, Abrikozenstraat 30, 2564 VS 's-Gravenhage, Abrikozenstraat 32, 2564 VS 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "adres": "Abrikozenstraat 30 te 's-Gravenhage; Abrikozenstraat 32 te 's-Gravenhage",
+    "beschrijving": "het veranderen van de voorgevel van de woning Abrikozenstraat 30 en 32 door het (gedeeltelijk) vervangen van de kozijnen",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "2027-01-19",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-575959.html",
+    "identifier": "gmb-2026-575959",
+    "marker-color": "#d62728",
+    "marker-size": "medium",
+    "aantal_op_deze_locatie": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.25713,
+     52.0651511
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "Omgevingsvergunning - Beschikking aanvraag buiten behandeling gesteld, Wilhelminastraat ter hoogte van huisnummer 7",
+    "type": "omgevingsvergunning",
+    "adres": "Wilhelminastraat ter hoogte van huisnummer 7",
+    "beschrijving": "Buiten behandeling - het kappen van 1 Californische cipres (stamomtrek 262 cm), staande in de Wilhelminastraat ter hoogte van huisnummer 7",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "2027-01-19",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-575661.html",
+    "identifier": "gmb-2026-575661",
+    "marker-color": "#d62728",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.331622,
+     52.08521
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "APV Vergunning - Besluiten, Betje Wolffstraat 279, 2533 HN 's-Gravenhage",
+    "type": "andere vergunning",
+    "adres": "Betje Wolffstraat 279 te 's-Gravenhage",
+    "beschrijving": "WV-PD348018, Het uitvoeren van wegwerkzaamheden van 1-2-2027 t/m 30-4-2027 ter hoogte van locatie Betje Wolffstraat 279",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "2027-01-19",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-576729.html",
+    "identifier": "gmb-2026-576729",
+    "marker-color": "#d62728",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.292349,
+     52.047626
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "Omgevingsvergunning - Beschikking aanvraag buiten behandeling gesteld, Cartesiusstraat 198, 2562 SP 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "adres": "Cartesiusstraat 198 te 's-Gravenhage",
+    "beschrijving": "het vergroten van de woning Cartesiusstraat 198 door het plaatsen van een dakkapel aan de achterzijde",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "2027-01-19",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-576114.html",
+    "identifier": "gmb-2026-576114",
+    "marker-color": "#d62728",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.279899,
+     52.07243
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "Omgevingsvergunning - Aangevraagd, Nootdorpse Landingslaan 226",
+    "type": "omgevingsvergunning",
+    "adres": "Nootdorpse Landingslaan 226",
+    "beschrijving": "het maken van een in- of uitrit bij het perceel Nootdorpse Landingslaan 226",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574562.html",
+    "identifier": "gmb-2026-574562",
+    "marker-color": "#d62728",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.376063,
+     52.044303
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "Omgevingsvergunning - Beschikking Verleend, Jan Luykenlaan 8, 2533 JR 's-Gravenhage, Jan Luykenlaan 64, 2533 JS 's-Gravenhage, Jan Luykenlaan 50, 2533 JS 's-Gravenhage, Jan Luykenlaan 84, 2533 JS 's-G",
+    "type": "omgevingsvergunning",
+    "adres": "Jan Luykenlaan 8 te 's-Gravenhage; Jan Luykenlaan 64 te 's-Gravenhage; Jan Luykenlaan 50 te 's-Gravenhage; Jan Luykenlaan 84 te 's-Gravenhage; Jan Luykenlaan 16 te 's-Gravenhage; Jan Luykenlaan 70 te 's-Gravenhage; Jan Luykenlaan 22 te 's-Gravenhage; Jan Luykenlaan 56 te 's-Gravenhage; Jan Luykenlaan 34 te 's-Gravenhage; Jan Luykenlaan 88 te 's-Gravenhage; Jan Luykenlaan 74 te 's-Gravenhage; Jan Luykenlaan 26 te 's-Gravenhage; Jan Luykenlaan 40 te 's-Gravenhage; Jan Luykenlaan 58 te 's-Gravenhage; Jan Luykenlaan 86 te 's-Gravenhage; Jan Luykenlaan 78 te 's-Gravenhage; Jan Luykenlaan 46 te 's-Gravenhage; Jan Luykenlaan 18 te 's-Gravenhage; Jan Luykenlaan 36 te 's-Gravenhage; Jan Luykenlaan 38 te 's-Gravenhage; Jan Luykenlaan 10 te 's-Gravenhage; Jan Luykenlaan 24 te 's-Gravenhage; Jan Luykenlaan 2 te 's-Gravenhage; Jan Luykenlaan 80 te 's-Gravenhage; Jan Luykenlaan 72 te 's-Gravenhage; Jan Luykenlaan 6 te 's-Gravenhage; Jan Luykenlaan 82 te 's-Gravenhage; Jan Luykenlaan 54 te 's-Gravenhage; Jan Luykenlaan 52 te 's-Gravenhage; Jan Luykenlaan 68 te 's-Gravenhage; Jan Luykenlaan 66 te 's-Gravenhage; Jan Luykenlaan 32 te 's-Gravenhage; Jan Luykenlaan 30 te 's-Gravenhage; Jan Luykenlaan 60 te 's-Gravenhage; Jan Luykenlaan 4 te 's-Gravenhage; Jan Luykenlaan 12 te 's-Gravenhage; Jan Luykenlaan 20 te 's-Gravenhage",
+    "beschrijving": "het herstellen en transformeren van de commerciële plint aan de Jan Luykenlaan 2 tot en met 88 door het aanbrengen van een natuurstenen plint en LED-lijnverlichting, het herstellen van de gevel en luifel, het vervangen van beglazing door isolatieglas en het vernieuwen van 2 deuren",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "2027-01-19",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-575091.html",
+    "identifier": "gmb-2026-575091",
+    "marker-color": "#d62728",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.296733,
+     52.052033
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "Omgevingsvergunning - Beschikking aanvraag buiten behandeling gesteld, Kamperfoeliestraat 85, 2563 KC 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "adres": "Kamperfoeliestraat 85 te 's-Gravenhage",
+    "beschrijving": "het plaatsen van een fietsenberging in de tuin van het pand Kamperfoeliestraat 85 aan de voorzijde",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "2027-01-19",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-575459.html",
+    "identifier": "gmb-2026-575459",
+    "marker-color": "#d62728",
+    "marker-size": "medium",
+    "aantal_op_deze_locatie": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.269661,
+     52.0684711
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "Omgevingsvergunning - Beschikking Verleend, Meppelweg 901, 2544 AX 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "adres": "Meppelweg 901 te 's-Gravenhage",
+    "beschrijving": "het plaatsen van een terrasafscheiding op het perceel Meppelweg 901",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "2027-01-19",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-575522.html",
+    "identifier": "gmb-2026-575522",
+    "marker-color": "#d62728",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.262293,
+     52.050353
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "Omgevingsvergunning - Verlengen behandeltermijn, Laan van Meerdervoort 356 A, 2563 BB 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "adres": "Laan van Meerdervoort 356 A te 's-Gravenhage",
+    "beschrijving": "het kappen van 2 taxussen (stamomtrekken 90 en 140 cm), staande in de achtertuin van het perceel Laan van Meerdervoort 356A en herbeplanting van 2 bomen",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-576514.html",
+    "identifier": "gmb-2026-576514",
+    "marker-color": "#d62728",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.275104,
+     52.07782
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "APV Vergunning - Besluiten, Katwijkstraat 32, 2586 VP 's-Gravenhage",
+    "type": "andere vergunning",
+    "adres": "Katwijkstraat 32 te 's-Gravenhage",
+    "beschrijving": "WV-PD388814, Het uitvoeren van wegwerkzaamheden van 01-02-2027 t/m 30-04-2027, ter hoogte van locatie Katwijkstraat 32",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "2027-01-18",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574899.html",
+    "identifier": "gmb-2026-574899",
+    "marker-color": "#d62728",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.281407,
+     52.10812
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "Omgevingsvergunning – Aanvraag gedeeltelijk verleend voor de ‘Bouwactiviteit (technisch)’ en gedeeltelijk geweigerd voor de ‘Bouwactiviteit (omgevingsplan)’, Morelstraat 148 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "adres": "Morelstraat 148 te 's-Gravenhage",
+    "beschrijving": "het vergroten van het pand Morelstraat 148 door het maken van een opbouw op de garage",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "2027-01-19",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-576356.html",
+    "identifier": "gmb-2026-576356",
+    "marker-color": "#d62728",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.256155,
+     52.069399
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "Omgevingsvergunning - Aangevraagd, Mallemolen 12, 2585 XJ 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "adres": "Mallemolen 12 te 's-Gravenhage",
+    "beschrijving": "het vergroten van het pand Mallemolen 12 door het maken van een dakuitbreiding aan de achterzijde en een dakkapel aan de voorzijde",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574652.html",
+    "identifier": "gmb-2026-574652",
+    "marker-color": "#d62728",
+    "marker-size": "medium",
+    "aantal_op_deze_locatie": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.310098,
+     52.0888661
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "Omgevingsvergunning - Aangevraagd, Jonckbloetplein 36, 2523 AS 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "adres": "Jonckbloetplein 36 te 's-Gravenhage",
+    "beschrijving": "het veranderen van de gevel van het pand Jonckbloetplein 36 door het plaatsen van een nieuw kozijn aan de voorzijde ten behoeve van de entree",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574646.html",
+    "identifier": "gmb-2026-574646",
+    "marker-color": "#d62728",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.321108,
+     52.058648
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "APV Vergunning - Besluiten, Uitenhagestraat 22, 2571 VV 's-Gravenhage",
+    "type": "andere vergunning",
+    "adres": "Uitenhagestraat 22 te 's-Gravenhage",
+    "beschrijving": "WV-PD388726, Het uitvoeren van wegwerkzaamheden van 1-2-2027 t/m 30-4-2027 ter hoogte van locatie Uitenhagestraat 22",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "2027-01-18",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574982.html",
+    "identifier": "gmb-2026-574982",
+    "marker-color": "#d62728",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.291149,
+     52.070477
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "APV Vergunning - Besluiten, Statenlaan 158, 2582 GX 's-Gravenhage",
+    "type": "andere vergunning",
+    "adres": "Statenlaan 158 te 's-Gravenhage",
+    "beschrijving": "PD194680, Het uitvoeren van wegwerkzaamheden van 04-01-2027 t/m 05-07-2027, ter hoogte van locatie Statenlaan 158",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "2027-01-18",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574976.html",
+    "identifier": "gmb-2026-574976",
+    "marker-color": "#d62728",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.270848,
+     52.096546
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "Omgevingsvergunning - Aangevraagd beginseluitspraak, Kruisbeklaan 2, 2566 CP 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "adres": "Kruisbeklaan 2 te 's-Gravenhage",
+    "beschrijving": "het veranderen van het pand Kruisbeklaan 2 door het vergroten van de garage en het plaatsen van een luifel",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-576338.html",
+    "identifier": "gmb-2026-576338",
+    "marker-color": "#d62728",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.242493,
+     52.073302
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "Omgevingsvergunning - Beschikking Verleend, Thomsonplein 26, 2565 KW 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "adres": "Thomsonplein 26 te 's-Gravenhage",
+    "beschrijving": "het veranderen van de woning Thomsonplein 26 door het maken van een constructieve doorbraak",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-576604.html",
+    "identifier": "gmb-2026-576604",
+    "marker-color": "#d62728",
+    "marker-size": "medium",
+    "aantal_op_deze_locatie": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.271028,
+     52.0790581
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "APV Vergunning - Besluiten, Gevers Deynootplein 189, 's-Gravenhage",
+    "type": "andere vergunning",
+    "adres": "Gevers Deynootplein 189 te 's-Gravenhage",
+    "beschrijving": "(wow-673916) CR202609247241, Het uitvoeren van telecom werkzaamheden van 04-01-2027 t/m 03-05-2027, ter hoogte van locatie Gevers Deynootplein 189",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "2027-01-18",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-575429.html",
+    "identifier": "gmb-2026-575429",
+    "marker-color": "#d62728",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.281448,
+     52.112002
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "Omgevingsvergunning - Beschikking Verleend, Tarwekamp/Gerstkamp (voorheen Tarwekamp 3)",
+    "type": "omgevingsvergunning",
+    "adres": "Tarwekamp/Gerstkamp ongenummerd",
+    "beschrijving": "het kappen van 4 dode/slechte bomen (stamomtrek 86-153 cm), staande op het perceel Tarwekamp/Gerstkamp (voorheen Tarwekamp 3)",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "2027-01-19",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-576617.html",
+    "identifier": "gmb-2026-576617",
+    "marker-color": "#d62728",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.352978,
+     52.088142
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "Omgevingsvergunning - Beschikking geweigerd, Stevinstraat 203, 2587 EG 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "adres": "Stevinstraat 203 te 's-Gravenhage",
+    "beschrijving": "het veranderen van de apotheek Stevinstraat 203 tot kinderopvang",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "2027-01-19",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-575543.html",
+    "identifier": "gmb-2026-575543",
+    "marker-color": "#d62728",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.293852,
+     52.111162
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "Omgevingsvergunning - Beschikking Verleend, Van der Burchlaan, Van Hogenhoucklaan, Waalsdorperweg, Van Diepenburchstraat eo",
+    "type": "omgevingsvergunning",
+    "adres": "Van der Burchlaan, Van Hogenhoucklaan, Waalsdorperweg, Van Diepenburchstraat eo",
+    "beschrijving": "het vervangen van de riolering en het aanleggen van een bodemenergiesysteem in de Van der Burchlaan en een deel van de Van Hogenhoucklaan en omgeving",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "2027-01-19",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-576053.html",
+    "identifier": "gmb-2026-576053",
+    "marker-color": "#d62728",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.314844,
+     52.10064
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "Omgevingsvergunning - Beschikking Verleend, in de openbare ruimte Plesmanweg ongenummerd naast nummer 931",
+    "type": "omgevingsvergunning",
+    "adres": "in de openbare ruimte Plesmanweg ongenummerd naast nummer 931",
+    "beschrijving": "het kappen van 1 eik en 1 iep (stamomtrek 114 - 137cm), staande in de openbare ruimte Plesmanweg naast nummer 931 en het herbeplanten van 2 bomen",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "2027-01-19",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-575600.html",
+    "identifier": "gmb-2026-575600",
+    "marker-color": "#d62728",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.301687,
+     52.10079
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "APV Vergunning - Rectificatie, Emmy Belinfantedreef 104, 2492 JV 's-Gravenhage",
+    "type": "andere vergunning",
+    "adres": "Emmy Belinfantedreef 104 te 's-Gravenhage",
+    "beschrijving": "wow 663696, Het uitvoeren van wegwerkzaamheden van 23-11-2026 t/m 26-2-2027 ter hoogte van locatie Emmy Belinfantedreef 104",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "2027-01-19",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-576706.html",
+    "identifier": "gmb-2026-576706",
+    "marker-color": "#d62728",
+    "marker-size": "medium",
+    "aantal_op_deze_locatie": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.404825,
+     52.0620581
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "Omgevingsvergunning - Aangevraagd beginseluitspraak, Willem de Zwijgerlaan 18 A, 2582 EP 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "adres": "Willem de Zwijgerlaan 18 A te 's-Gravenhage",
+    "beschrijving": "het gedeeltelijk verdiepen van het balkon op de 1e verdieping aan de achterzijde van het pand Willem de Zwijgerlaan 18A",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-576009.html",
+    "identifier": "gmb-2026-576009",
+    "marker-color": "#d62728",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.276047,
+     52.090515
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "Omgevingsvergunning - Beschikking Verleend, Pinksterbloemplein 17, 2555 EM 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "adres": "Pinksterbloemplein 17 te 's-Gravenhage",
+    "beschrijving": "het veranderen van de woning Pinksterbloemplein 17 door het maken van 2 constructieve doorbraken",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "2027-01-19",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574755.html",
+    "identifier": "gmb-2026-574755",
+    "marker-color": "#d62728",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.241199,
+     52.067072
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "Omgevingsvergunning - Verlengen behandeltermijn, Hoefkade 1272, 2525 HL 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "adres": "Hoefkade 1272 te 's-Gravenhage",
+    "beschrijving": "het veranderen van de winkel Hoefkade 1272 tot een alcoholvrije lunchroom (categorie 1)",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-576440.html",
+    "identifier": "gmb-2026-576440",
+    "marker-color": "#d62728",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.30044,
+     52.062187
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "Omgevingsvergunning - Aangevraagd, Oostergosingel 17, 2548 NW 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "adres": "Oostergosingel 17 te 's-Gravenhage",
+    "beschrijving": "het plaatsen van een schutting en een overkapping aan de achterzijde van het pand Oostergosingel 17",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574603.html",
+    "identifier": "gmb-2026-574603",
+    "marker-color": "#d62728",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.293806,
+     52.03294
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "Omgevingsvergunning - Aangevraagd, nabij Houtrustlaan 1",
+    "type": "omgevingsvergunning",
+    "adres": "nabij Houtrustlaan 1",
+    "beschrijving": "het aanleggen van een laagspanningskabel door middel van een raket persing en open ontgraving voor een nieuwe E aansluiting nabij Houtrustlaan 1",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574952.html",
+    "identifier": "gmb-2026-574952",
+    "marker-color": "#d62728",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.269111,
+     52.083964
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "Omgevingsvergunning - Aangevraagd, Van Alkemadelaan 219, 2597 AG 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "adres": "Van Alkemadelaan 219 te 's-Gravenhage",
+    "beschrijving": "het veranderen van het pand Van Alkemadelaan 219 door het plaatsen van een zonwering (legalisatie)",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574502.html",
+    "identifier": "gmb-2026-574502",
+    "marker-color": "#d62728",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.319323,
+     52.102576
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "Omgevingsvergunning - Beschikking aanvraag buiten behandeling gesteld, Jan Krosstraat ongenummerd",
+    "type": "omgevingsvergunning",
+    "adres": "Jan Krosstraat ongenummerd",
+    "beschrijving": "het plaatsen van een vending machine met omhulsel aan de Jan Krosstraat ongenummerd",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "2027-01-19",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-576308.html",
+    "identifier": "gmb-2026-576308",
+    "marker-color": "#d62728",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.290369,
+     52.073665
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "Omgevingsvergunning - Beschikking Verleend, Paviljoensgracht 18 2512 BP 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "adres": "",
+    "beschrijving": "het afwijken van regels in het omgevingsplan voor het gedeeltelijk veranderen van de begane grond en de 1e verdieping van het verenigingsgebouw Paviljoensgracht 18 ten behoeve van het vestigen van een sociaal-culturele vrijplaats",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "2027-01-19",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-576194.html",
+    "identifier": "gmb-2026-576194",
+    "marker-color": "#d62728",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.311827,
+     52.074583
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "APV Vergunning - Besluiten, Korte Houtstraat 14, 2511 CD 's-Gravenhage",
+    "type": "andere vergunning",
+    "adres": "Korte Houtstraat 14 te 's-Gravenhage",
+    "beschrijving": "Jaarterras, Jaarterras aan de gevel ter hoogte van locatie Korte Houtstraat 14",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "2027-01-18",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-575500.html",
+    "identifier": "gmb-2026-575500",
+    "marker-color": "#d62728",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.317129,
+     52.07919
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "Omgevingsvergunning - Aangevraagd, Sweelinckplein 77, 2517 GL 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "adres": "Sweelinckplein 77 te 's-Gravenhage",
+    "beschrijving": "het vergroten van het pand Sweelinckplein 77 door het plaatsen van een aanbouw",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-575076.html",
+    "identifier": "gmb-2026-575076",
+    "marker-color": "#d62728",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.286117,
+     52.083516
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "Omgevingsvergunning - Aangevraagd, Rietzangerlaan 30, 2566 SW 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "adres": "Rietzangerlaan 30 te 's-Gravenhage",
+    "beschrijving": "het kappen van 1 papierberk (stamomtrek 97 cm), staande op het voorerf van het perceel Rietzangerlaan 30 en herbeplanting",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-575716.html",
+    "identifier": "gmb-2026-575716",
+    "marker-color": "#d62728",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.249839,
+     52.077672
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "Omgevingsvergunning - Aangevraagd, Van Kijfhoeklaan 38, 2597 TD 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "adres": "Van Kijfhoeklaan 38 te 's-Gravenhage",
+    "beschrijving": "het vergroten van het pand Van Kijfhoeklaan 38 door het plaatsen van een aan/uitbouw aan de achterzijde",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-575830.html",
+    "identifier": "gmb-2026-575830",
+    "marker-color": "#d62728",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.321303,
+     52.103284
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "Omgevingsvergunning - Aanvraag gedeeltelijk vergunningsvrij voor de ‘Bouwactiviteit (technisch)’, Dr. Lelykade 10 2583 CM 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "adres": "Dr. Lelykade 10",
+    "beschrijving": "het veranderen van de voorgevel van de sportschool Dr. Lelykade 10 door het plaatsen van één reclame-uiting",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-576499.html",
+    "identifier": "gmb-2026-576499",
+    "marker-color": "#d62728",
+    "marker-size": "medium",
+    "aantal_op_deze_locatie": 3
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.269177,
+     52.0993591
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "Omgevingsvergunning - Beschikking aanvraag buiten behandeling gesteld, Rhone 18, 2491 AP 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "adres": "Rhone 18 te 's-Gravenhage",
+    "beschrijving": "het veranderen van de gevel van het pand Rhone 18 door het plaatsen van 2 reclame-uitingen",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "2027-01-19",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-575799.html",
+    "identifier": "gmb-2026-575799",
+    "marker-color": "#d62728",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.394156,
+     52.071242
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "APV Vergunning - Besluiten, Binckhorstlaan 249, 2516 BB 's-Gravenhage",
+    "type": "andere vergunning",
+    "adres": "Binckhorstlaan 249 te 's-Gravenhage",
+    "beschrijving": "W1082, Het uitvoeren van wegwerkzaamheden van 28-9-2026 t/m 19-12-2026 ter hoogte van locatie Binckhorstlaan 249",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "2027-01-18",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574877.html",
+    "identifier": "gmb-2026-574877",
+    "marker-color": "#d62728",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.339783,
+     52.065856
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "Omgevingsvergunning - Beschikking Verleend, Olgaland 30, 2591 JB 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "adres": "Olgaland 30 te 's-Gravenhage",
+    "beschrijving": "het kappen van 1 roodbladige kerspruim (stamomtrek 88 cm), staande in de voortuin van Olgaland 30",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "2027-01-19",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574497.html",
+    "identifier": "gmb-2026-574497",
+    "marker-color": "#d62728",
+    "marker-size": "medium",
+    "aantal_op_deze_locatie": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.363619,
+     52.0986991
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "Omgevingsvergunning - Beschikking Verleend, Tuinfluiterlaan 35, 2566 SJ 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "adres": "Tuinfluiterlaan 35 te 's-Gravenhage",
+    "beschrijving": "het veranderen van de woning Tuinfluiterlaan 35 door het maken van een constructieve doorbraak op de eerste verdieping",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "2027-01-19",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574985.html",
+    "identifier": "gmb-2026-574985",
+    "marker-color": "#d62728",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.249004,
+     52.078569
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "Omgevingsvergunning - Aangevraagd, Oostmadeweg 21, 2553 EH 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "adres": "Oostmadeweg 21 te 's-Gravenhage",
+    "beschrijving": "het verschuiven van bestaande in/uitrit bij het perceel Oostmadeweg 21",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-575520.html",
+    "identifier": "gmb-2026-575520",
+    "marker-color": "#d62728",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.221923,
+     52.039194
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "titel": "Omgevingsvergunning - Aangevraagd, Oostergosingel 26, 2548 NV 's-Gravenhage",
+    "type": "omgevingsvergunning",
+    "adres": "Oostergosingel 26 te 's-Gravenhage",
+    "beschrijving": "het kappen van 1 boom (stamomtrek 47 cm), staande in de voortuin van het perceel Oostergosingel 26",
+    "gepubliceerd": "2026-12-10",
+    "einde_reactietermijn": "",
+    "startdatum": "",
+    "einddatum": "",
+    "link": "https://zoek.officielebekendmakingen.nl/gmb-2026-574516.html",
+    "identifier": "gmb-2026-574516",
+    "marker-color": "#d62728",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.293877,
+     52.032681
     ]
    }
   }
